@@ -164,7 +164,7 @@ vol-targeted, so compare Sharpe ratios rather than raw returns or drawdowns.
 
 ### 7. Robustness (`robustness.py`)
 * **In-sample / out-of-sample.** The lookback (1, 3, 6 or 12 months) is chosen
-  by in-sample Sharpe over 2007–2018 by code, with no manual tuning. The chosen
+  by in-sample Sharpe over 2008–2018 by code, with no manual tuning. The chosen
   setting is then run once on 2019 to date and not changed afterwards.
   
 * **Why the headline uses 12 months, not the in-sample winner.** The 12-month
