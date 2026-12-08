@@ -1,0 +1,19 @@
+{
+  "sample_start": "2008-02-01",
+  "sample_end": "2026-12-04",
+  "chosen_lookback_months": 3,
+  "config": {
+    "signal": "tsmom",
+    "lookback_months": 12,
+    "ma_fast": 50,
+    "ma_slow": 200,
+    "excess_signal": true,
+    "vol_method": "ewma",
+    "vol_window": 60,
+    "corr_window": 252,
+    "target_vol": 0.1,
+    "max_leverage": 3.0,
+    "cost_bps": 5.0,
+    "exec_delay": 1
+  }
+}
