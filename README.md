@@ -166,6 +166,14 @@ vol-targeted, so compare Sharpe ratios rather than raw returns or drawdowns.
 * **In-sample / out-of-sample.** The lookback (1, 3, 6 or 12 months) is chosen
   by in-sample Sharpe over 2007–2018 by code, with no manual tuning. The chosen
   setting is then run once on 2019 to date and not changed afterwards.
+  
+* **Why the headline uses 12 months, not the in-sample winner.** The 12-month
+  lookback was fixed in advance from MOP (2012), before any data were
+  downloaded, so it involves no fitting to this sample. The in-sample /
+  out-of-sample exercise is a separate test of a purely data-driven choice.
+  Switching the headline to whichever lookback looks best after the fact
+  would be exactly the overfitting the split is meant to prevent.
+  
 * **Lookback sensitivity:** Sharpe for 1, 3, 6 and 12 months, in-sample,
   out-of-sample and full sample.
 * **Cost sensitivity:** 0, 5, 10 and 20 bps per side.
